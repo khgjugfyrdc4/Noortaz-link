@@ -1,6 +1,5 @@
 {
-  "provider": "supabase",
-  "url": "https://nmfnvzduuzwwpvhhopmn.supabase.co",
-  "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5tZm52emR1dXp3d3B2aGhvcG1uIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzODg4ODYsImV4cCI6MjExMTk2NDg4Nn0.SGRXpQHll4tQxmC3W4ZDrNF7hDv2p8s_MArrhH5QjQ8",
+  "provider": "cloudflare",
+  "url": "https://noortaz-api.reza-mansoreee1385.workers.dev/",
   "at": "2026-12-04T17:13:55.858Z"
 }
